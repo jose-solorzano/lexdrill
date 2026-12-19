@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jose-solorzano.github.io/lexdrill/sitemap.xml
